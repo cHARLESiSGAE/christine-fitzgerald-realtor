@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#111312" />
+  <meta name="description" content="Christine Fitzgerald — United Real Estate San Diego. Poway & North County representation with steady guidance for probate, divorce, and senior transitions." />
+  <title>Christine Fitzgerald | Poway & San Diego Real Estate</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400,500,600,700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --cream:#F6F1E8;
+      --cream2:#EFE7DA;
+      --char:#141617;
+      --char2:#0f1113;
+      --ink:#1b1d1e;
+      --muted:#6e6a63;
+      --accent:#B5674A; /* keep brand continuity */
+      --accent2:#d08b71;
+      --radius:22px;
+      --max:1120px;
+      --ease:cubic-bezier(.2,.8,.2,1);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Lato, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--ink);
+      background:linear-gradient(180deg, var(--cream) 0%, var(--cream2) 55%, var(--cream) 100%);
+      letter-spacing:.2px;
+      overflow-x:hidden;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{width:min(var(--max), calc(100% - 48px)); margin-inline:auto;}
+
+    /* Cursor overlay (system cursor stays visible) */
+    @media (hover:none), (pointer:coarse){.cursor,.cursor-dot{display:none!important}}
+    .cursor{position:fixed; left:0; top:0; width:38px; height:38px; border-radius:999px; border:1px solid rgba(255,255,255,.32); background:rgba(245,241,233,.08); backdrop-filter: blur(10px); transform: translate(-50%,-50%); pointer-events:none; z-index:10000; mix-blend-mode:difference; transition: width 220ms var(--ease), height 220ms var(--ease), transform 140ms linear;}
+    .cursor-dot{position:fixed; left:0; top:0; width:6px; height:6px; border-radius:999px; background:rgba(181,103,74,.95); transform: translate(-50%,-50%); pointer-events:none; z-index:10001; transition: transform 110ms linear, opacity 180ms var(--ease);}
+
+    /* Nav */
+    .nav-wrap{position:sticky; top:0; z-index:999; background:rgba(246,241,232,.86); backdrop-filter: blur(10px); border-bottom:1px solid rgba(20,22,23,.08)}
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:16px 0; gap:14px}
+    .brand{display:flex; align-items:baseline; gap:10px}
+    .brand .name{font-family:"Bodoni Moda", serif; font-weight:600; font-size:20px; letter-spacing:.6px}
+    .brand .meta{font-size:12px; color:var(--muted); letter-spacing:.14em; text-transform:uppercase}
+    .links{display:flex; align-items:center; gap:16px; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:rgba(27,29,30,.86)}
+    .links a{padding:10px 8px; border-radius:999px; transition: background 200ms var(--ease)}
+    .links a:hover{background:rgba(20,22,23,.05)}
+    .btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:12px 16px; border-radius:999px; border:1px solid rgba(20,22,23,.14); background:rgba(246,241,232,.72); font-size:13px; letter-spacing:.12em; text-transform:uppercase; transition: transform 200ms var(--ease), border-color 200ms var(--ease)}
+    .btn:hover{transform: translateY(-1px); border-color: rgba(181,103,74,.55)}
+    .btn.primary{background: linear-gradient(135deg, rgba(181,103,74,.95), rgba(208,139,113,.86)); color:#fff; border-color: rgba(181,103,74,.5); box-shadow: 0 18px 40px rgba(181,103,74,.18)}
+
+    /* Hero */
+    .hero{background: radial-gradient(1200px 700px at 18% 12%, rgba(181,103,74,.18), transparent 55%), linear-gradient(180deg,var(--char2),var(--char)); color: var(--cream); border-bottom:1px solid rgba(255,255,255,.14); overflow:hidden; position:relative}
+    .hero::before{content:""; position:absolute; inset:0; opacity:.18; mix-blend-mode: overlay; background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.35 0"/></filter><rect width="160" height="160" filter="url(%23n)" opacity="0.35"/></svg>'); pointer-events:none}
+    .hero-inner{position:relative; padding:84px 0 64px 0}
+    .grid{display:grid; grid-template-columns: 1.05fr .95fr; gap:34px; align-items:end}
+    @media (max-width: 980px){.grid{grid-template-columns:1fr; align-items:start} .hero-inner{padding:74px 0 58px 0}}
+    .kicker{display:inline-flex; align-items:center; gap:10px; padding:10px 12px; border:1px solid rgba(255,255,255,.18); border-radius:999px; background: rgba(15,17,19,.35); backdrop-filter: blur(10px); font-size:12px; letter-spacing:.16em; text-transform:uppercase; color: rgba(246,241,232,.88)}
+    .kicker .dot{width:6px; height:6px; border-radius:99px; background: var(--accent); box-shadow: 0 0 0 6px rgba(181,103,74,.16)}
+    h1{margin:18px 0 0 0; font-family:"Bodoni Moda", serif; font-weight:600; letter-spacing:.02em; line-height:.98; font-size: clamp(44px, 6vw, 72px)}
+    .tagline{margin:16px 0 0 0; max-width: 58ch; line-height:1.75; color: rgba(246,241,232,.82)}
+    .hero-actions{margin-top:24px; display:flex; gap:12px; flex-wrap:wrap}
+
+    .media{border:1px solid rgba(255,255,255,.14); border-radius: calc(var(--radius) + 8px); overflow:hidden; background: rgba(15,17,19,.26); box-shadow: 0 26px 65px rgba(0,0,0,.30)}
+    .media .frame{aspect-ratio: 4/5; background: radial-gradient(900px 420px at 40% 30%, rgba(181,103,74,.26), transparent 58%), linear-gradient(135deg, rgba(246,241,232,.10), rgba(246,241,232,.02));}
+    .media img{width:100%; height:100%; object-fit:cover; display:block}
+    .media .cap{padding:14px 16px; border-top:1px solid rgba(255,255,255,.12); font-size:12px; letter-spacing:.14em; text-transform:uppercase; color: rgba(246,241,232,.74); display:flex; justify-content:space-between; gap:12px}
+
+    /* Sections */
+    section{padding: 78px 0}
+    @media (max-width:700px){section{padding: 62px 0}}
+    .head{display:flex; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom: 22px}
+    .head h2{margin:0; font-family:"Bodoni Moda", serif; font-weight:600; font-size: clamp(28px, 3.4vw, 44px); line-height:1.06}
+    .head p{margin:0; color: var(--muted); max-width: 56ch; line-height:1.7; font-size:14px}
+    .rule{height:1px; background: linear-gradient(90deg, rgba(181,103,74,0), rgba(181,103,74,.55), rgba(181,103,74,0)); margin-top: 16px; opacity:.85}
+
+    .cards{display:grid; grid-template-columns: 1fr 1fr; gap:18px}
+    @media (max-width: 980px){.cards{grid-template-columns:1fr}}
+    .card{border:1px solid rgba(20,22,23,.10); border-radius: var(--radius); background: rgba(246,241,232,.72); box-shadow: 0 24px 70px rgba(20,22,23,.06)}
+    .pad{padding:24px}
+    .pill{display:flex; justify-content:space-between; align-items:center; padding:14px 16px; border-radius:16px; background: rgba(20,22,23,.03); border:1px solid rgba(20,22,23,.08); margin-bottom: 12px}
+    .pill .k{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color: var(--muted)}
+    .pill .v{font-weight:700; color: var(--char)}
+
+    /* Contact */
+    form{display:grid; gap:12px}
+    label{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color: var(--muted)}
+    input, textarea{width:100%; padding:14px 14px; border-radius:16px; border:1px solid rgba(20,22,23,.12); background: rgba(246,241,232,.84); font:inherit; color: var(--char); outline:none; transition: border-color 180ms var(--ease), box-shadow 180ms var(--ease)}
+    textarea{min-height:120px; resize: vertical}
+    input:focus, textarea:focus{border-color: rgba(181,103,74,.55); box-shadow: 0 0 0 5px rgba(181,103,74,.12)}
+    .fine{margin-top:10px; color: var(--muted); font-size: 13px; line-height:1.7}
+
+    footer{padding: 42px 0 54px 0; border-top:1px solid rgba(20,22,23,.08); color: var(--muted); font-size: 13px; line-height:1.8}
+
+    .reveal{opacity:0; transform: translateY(14px); transition: opacity 700ms var(--ease), transform 700ms var(--ease)}
+    .reveal.in{opacity:1; transform: translateY(0)}
+    [id]{scroll-margin-top: 84px;}
+  </style>
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="#top" data-cursor="link">
+          <span class="name">Christine Fitzgerald</span>
+          <span class="meta">United Real Estate • San Diego</span>
+        </a>
+        <div class="links" role="navigation">
+          <a href="#about" data-cursor="link">About</a>
+          <a href="#services" data-cursor="link">Services</a>
+          <a href="#contact" data-cursor="link">Contact</a>
+        </div>
+        <a class="btn primary" href="#contact" data-cursor="link">Request a consult</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="grid">
+            <div>
+              <div class="kicker reveal"><span class="dot" aria-hidden="true"></span><span>Poway • San Diego</span><span style="opacity:.55">•</span><span>Millennium Club</span></div>
+              <h1 class="reveal" style="transition-delay:90ms">Steady guidance,<br/>clear next steps.</h1>
+              <p class="tagline reveal" style="transition-delay:150ms">
+                Real estate decisions are rarely just “real estate.” Whether you’re navigating a life transition, selling a family home, or purchasing with a long-term plan,
+                you deserve an advocate who’s calm, responsive, and deeply local.
+              </p>
+              <div class="hero-actions reveal" style="transition-delay:220ms">
+                <a class="btn primary" href="#contact" data-cursor="link">Talk privately</a>
+                <a class="btn" href="#services" data-cursor="link">See specialties</a>
+              </div>
+            </div>
+
+            <aside class="reveal" style="transition-delay:180ms; display:grid; gap:14px">
+              <div class="media" aria-label="Portrait">
+                <div class="frame">
+                  <!-- Replace with real headshot URL when available -->
+                  <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='1000'><defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='%23141617' stop-opacity='0.35'/><stop offset='1' stop-color='%23B5674A' stop-opacity='0.25'/></linearGradient></defs><rect width='100%25' height='100%25' fill='url(%23g)'/><circle cx='400' cy='390' r='140' fill='%23F6F1E8' fill-opacity='0.10'/><rect x='190' y='530' width='420' height='360' rx='190' fill='%23F6F1E8' fill-opacity='0.09'/><text x='50%25' y='90%25' text-anchor='middle' fill='%23F6F1E8' fill-opacity='0.55' font-family='Lato, Arial' font-size='22' letter-spacing='3'>ADD PHOTO</text></svg>" alt="Christine Fitzgerald" loading="eager" decoding="async" />
+                </div>
+                <div class="cap"><span><b style="color:rgba(246,241,232,.92)">Christine Fitzgerald</b></span><span style="opacity:.85">Poway • SD</span></div>
+              </div>
+
+              <div class="card pad" style="background: rgba(15,17,19,.36); border-color: rgba(255,255,255,.14); color: var(--cream)">
+                <div style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color: rgba(246,241,232,.74)">Known for</div>
+                <div style="margin-top:10px; font-family:'Bodoni Moda',serif; font-size: 26px; line-height:1.15">Probate, divorce & senior-focused care.</div>
+                <div style="margin-top:10px; color: rgba(246,241,232,.74); line-height:1.7; font-size:14px">
+                  A process designed to reduce stress: transparent timelines, consistent updates, and gentle, decisive negotiation.
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="head reveal">
+          <div>
+            <h2>Experienced, measured, client-first.</h2>
+            <div class="rule" aria-hidden="true"></div>
+          </div>
+          <p>
+            A modern personal site should feel like a calm conversation—not a brokerage template URL.
+          </p>
+        </div>
+
+        <div class="cards">
+          <div class="card pad reveal">
+            <div style="font-family:'Bodoni Moda',serif; font-weight:600; font-size:22px">Bio</div>
+            <p style="margin:12px 0 0 0; line-height:1.9; color: rgba(27,29,30,.92)">
+              Christine Fitzgerald is a United Real Estate agent serving Poway and San Diego County.
+              With over a decade of experience and recognition including Millennium Club, she’s known for thoughtful guidance during high-stakes transitions.
+              <br/><br/>
+              If you’re navigating probate, divorce, downsizing, or a time-sensitive move, Christine brings structure and clarity—so you can make confident decisions.
+            </p>
+          </div>
+          <div class="reveal">
+            <div class="pill"><span class="k">Markets</span><span class="v">Poway • San Diego</span></div>
+            <div class="pill"><span class="k">Specialties</span><span class="v">Probate • Divorce • Seniors</span></div>
+            <div class="pill"><span class="k">Recognition</span><span class="v">Millennium Club</span></div>
+            <div class="pill"><span class="k">Contact</span><span class="v">cfitzgeraldsd@gmail.com</span></div>
+            <div class="card pad" style="margin-top:14px">
+              <div style="font-family:'Bodoni Moda',serif; font-weight:600; font-size:22px">Why this upgrade matters</div>
+              <p style="margin:12px 0 0 0; color: var(--muted); line-height:1.85; font-size:14px">
+                Brokerage subdomains are fine as a backup. Your personal brand needs a URL people remember, a design that feels current,
+                and a contact experience that’s polished.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="head reveal">
+          <div>
+            <h2>Specialties</h2>
+            <div class="rule" aria-hidden="true"></div>
+          </div>
+          <p>
+            Focused services designed for clarity, discretion, and a smoother timeline.
+          </p>
+        </div>
+
+        <div class="cards">
+          <div class="card pad reveal">
+            <div style="font-family:'Bodoni Moda',serif; font-weight:600; font-size:22px">Probate & trust sales</div>
+            <p style="margin:12px 0 0 0; color: rgba(27,29,30,.92); line-height:1.9">
+              Coordinated communication, realistic timelines, and a plan that respects the family and the property.
+            </p>
+          </div>
+          <div class="card pad reveal" style="transition-delay:90ms">
+            <div style="font-family:'Bodoni Moda',serif; font-weight:600; font-size:22px">Divorce & life transitions</div>
+            <p style="margin:12px 0 0 0; color: rgba(27,29,30,.92); line-height:1.9">
+              Calm guidance and steady negotiation—so decisions stay clear even when emotions run high.
+            </p>
+          </div>
+          <div class="card pad reveal" style="transition-delay:140ms">
+            <div style="font-family:'Bodoni Moda',serif; font-weight:600; font-size:22px">Senior-focused support</div>
+            <p style="margin:12px 0 0 0; color: rgba(27,29,30,.92); line-height:1.9">
+              Downsizing, relocation, and right-sizing—handled with patience, respect, and strong follow-through.
+            </p>
+          </div>
+          <div class="card pad reveal" style="transition-delay:190ms">
+            <div style="font-family:'Bodoni Moda',serif; font-weight:600; font-size:22px">Buyers & sellers</div>
+            <p style="margin:12px 0 0 0; color: rgba(27,29,30,.92); line-height:1.9">
+              Pricing strategy, prep checklists, and marketing that feels modern—not templated.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="head reveal">
+          <div>
+            <h2>Contact</h2>
+            <div class="rule" aria-hidden="true"></div>
+          </div>
+          <p>Private, prompt, and pressure-free.</p>
+        </div>
+
+        <div class="cards">
+          <div class="card pad reveal">
+            <form id="contactForm" novalidate>
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="name" autocomplete="name" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="Tell me your timeline, neighborhood preferences, and what you’d like help with…"></textarea>
+              </div>
+              <button class="btn primary" type="submit" data-cursor="link">Send</button>
+              <p class="fine" id="formNote">Mailto fallback for demo. Wire to a form handler for production.</p>
+            </form>
+          </div>
+          <aside class="card pad reveal" style="transition-delay:90ms; background: linear-gradient(135deg, rgba(20,22,23,.92), rgba(20,22,23,.82)); color: var(--cream); border-color: rgba(255,255,255,.12)">
+            <div style="font-family:'Bodoni Moda',serif; font-weight:600; font-size:26px">Christine Fitzgerald</div>
+            <div style="margin-top:10px; color: rgba(246,241,232,.74); letter-spacing:.14em; text-transform:uppercase; font-size:12px">United Real Estate • San Diego</div>
+            <div style="margin-top:14px; display:grid; gap:10px">
+              <a class="pill" href="mailto:cfitzgeraldsd@gmail.com" data-cursor="link" style="margin:0; background: rgba(15,17,19,.30); border-color: rgba(255,255,255,.14)">
+                <span class="k" style="color: rgba(246,241,232,.72)">Email</span><span class="v" style="color: rgba(246,241,232,.92)">cfitzgeraldsd@gmail.com</span>
+              </a>
+              <a class="pill" href="tel:+16195189620" data-cursor="link" style="margin:0; background: rgba(15,17,19,.30); border-color: rgba(255,255,255,.14)">
+                <span class="k" style="color: rgba(246,241,232,.72)">Phone</span><span class="v" style="color: rgba(246,241,232,.92)">(619) 518-9620</span>
+              </a>
+            </div>
+            <p style="margin:14px 0 0 0; color: rgba(246,241,232,.78); line-height:1.85; font-size:14px">
+              Serving Poway and San Diego County. If you’re in a time-sensitive transition, include your timeline and preferred contact method.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap">
+      <div>
+        <div style="font-family:'Bodoni Moda',serif; font-weight:600; color:var(--char)">Christine Fitzgerald</div>
+        <div>United Real Estate • San Diego • Poway</div>
+      </div>
+      <div>© <span id="year"></span></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Scroll reveal
+    (function(){
+      const els = Array.from(document.querySelectorAll('.reveal'));
+      const io = new IntersectionObserver((entries)=>{
+        entries.forEach(en=>{
+          if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+        });
+      }, {threshold: 0.14, rootMargin: '0px 0px -10% 0px'});
+      els.forEach(el=>io.observe(el));
+    })();
+
+    // Cursor
+    (function(){
+      const cursor = document.querySelector('.cursor');
+      const dot = document.querySelector('.cursor-dot');
+      if(!cursor || !dot) return;
+      let x = innerWidth/2, y = innerHeight/2;
+      let tx = x, ty = y;
+      const speed = 0.14;
+      function raf(){
+        tx += (x - tx) * speed;
+        ty += (y - ty) * speed;
+        cursor.style.transform = `translate(${tx}px, ${ty}px) translate(-50%, -50%)`;
+        dot.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%)`;
+        requestAnimationFrame(raf);
+      }
+      requestAnimationFrame(raf);
+      addEventListener('mousemove', (e)=>{ x=e.clientX; y=e.clientY; dot.style.opacity='1'; });
+      addEventListener('mouseleave', ()=>{ dot.style.opacity='0'; });
+    })();
+
+    // Contact form (mailto)
+    (function(){
+      const form = document.getElementById('contactForm');
+      const note = document.getElementById('formNote');
+      if(!form) return;
+      form.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        const name = (form.name?.value || '').trim();
+        const email = (form.email?.value || '').trim();
+        const message = (form.message?.value || '').trim();
+        if(!name || !email || !message){ note.textContent='Please complete name, email, and message.'; note.style.color='rgba(181,103,74,.95)'; return; }
+        const subject = encodeURIComponent('Website inquiry — Christine Fitzgerald');
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+        location.href = `mailto:cfitzgeraldsd@gmail.com?subject=${subject}&body=${body}`;
+        note.textContent='Opening your email app…'; note.style.color='rgba(110,106,99,1)';
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
